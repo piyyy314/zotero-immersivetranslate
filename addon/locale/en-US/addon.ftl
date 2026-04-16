@@ -18,7 +18,7 @@ translateModel-kimi-qwen = Kimi + Qwen(Limited Test)
 translateModel-kimi-deepseek = Kimi + DeepSeek(Limited Test)
 translateModel-deepseek = DeepSeek
 translateModel-doubao = Doubao
-translateModel-glm-4-plus = GLM-4-Plus
+translateModel-glm-4-plus = GLM 4.7
 translateModel-OpenAI = OpenAI
 translateModel-Gemini = Gemini
 translateModel-glm-4-flash = GLM-4-Flash
@@ -35,6 +35,9 @@ dual_mode_lort = Side-by-side: Original | Translation
 dual_mode_ltro = Side-by-side: Translation | Original
 dual_mode_uodt = Page Alternation: Original Text First
 dual_mode_utdo = Page Alternation: Translation First
+
+layoutModel-version-2 = Version 2
+layoutModel-version-3 = Version 3
 
 confirm-title = Translate Confirm
 confirm-options = Options
@@ -99,9 +102,7 @@ task-retry-success = Task retry queued successfully
 task-retry-tip = Only failed tasks can be retried
 
 # Network and download related strings
-network-connection-issue = Download Overtime(Network connection issue)
+network-slow-title = Slow Network Access
+network-slow-message = If you are in mainland China, you can contact customer service to migrate to Immersive Translate Speed Edition and generate an authorization code for a more stable Zotero plugin experience.
+network-slow-dont-remind = Don't remind again
 download-failed = Download failed
-check-network-connection = Check and change network environment
-visit-web-translation-service = Visit web translation service
-web-translation-service-description = Experience web translation feature
-network-issue-prompt = Network connection issue detected, current network environment may not be able to connect to the server. Solutions: 1. { $check_network } 2. Click link to { $web_service }:
